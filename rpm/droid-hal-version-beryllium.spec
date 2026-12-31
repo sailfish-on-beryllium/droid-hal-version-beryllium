@@ -1,4 +1,4 @@
-# From droid-hal-version/droid-hal-version-@DEVICE@.spec.template (DVD_PIN).
+# From droid-hal-version/droid-hal-version-@DEVICE@.spec.template.
 
 %define device beryllium
 %define vendor xiaomi
