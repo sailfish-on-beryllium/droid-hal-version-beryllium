@@ -7,8 +7,9 @@
 %define vendor_pretty Xiaomi
 %define device_pretty Poco F1
 
-# Template defaults; unverified for this device (settle on the device:
-# vibrator HAL and /sys/class/leds in the inventory).
+# Vibration: the native vibrator plugin drives /sys/class/leds/vibrator (no
+# timed_output on this kernel). LED: mce drives the notification LED,
+# /sys/class/leds/white; have_led adds mce-plugin-libhybris.
 %define have_vibrator_native 1
 %define have_led 1
 
